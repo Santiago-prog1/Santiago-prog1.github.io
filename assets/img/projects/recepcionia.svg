@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#151a3a" stroke-width="1"/></pattern>
+    <radialGradient id="c1" cx=".2" cy=".3" r=".6"><stop offset="0" stop-color="#a855f7" stop-opacity=".3"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="#22e4ff" stop-opacity=".22"/><stop offset="1" stop-color="#22e4ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="#070914"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect width="800" height="500" fill="url(#c1)"/>
+  <rect width="800" height="500" fill="url(#c2)"/>
+
+  <!-- ventana de chat -->
+  <rect x="90" y="40" width="340" height="420" rx="20" fill="#a855f7" opacity=".3" filter="url(#blur)"/>
+  <rect x="90" y="40" width="340" height="420" rx="20" fill="#0b0f24" stroke="#2a3170"/>
+  <path d="M90 60a20 20 0 0 1 20-20h300a20 20 0 0 1 20 20v36H90z" fill="#10152f"/>
+  <circle cx="122" cy="68" r="16" fill="url(#grad)"/>
+  <path d="M114 70 h16 M118 64 v-3 M126 64 v-3" stroke="#07101e" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="148" y="66" fill="#e8ecff" font-size="14" font-weight="700">RecepcionIA</text>
+  <circle cx="152" cy="80" r="3" fill="#34d399"/><text x="160" y="84" fill="#6b74a8" font-size="10">bot · en línea</text>
+
+  <!-- mensajes -->
+  <rect x="250" y="116" width="164" height="38" rx="14" fill="#1e2a5a"/>
+  <text x="264" y="140" fill="#e8ecff" font-size="12">Hola, ¿tienen turno?</text>
+  <rect x="106" y="168" width="210" height="56" rx="14" fill="#141a3a" stroke="#2a3170"/>
+  <text x="120" y="190" fill="#c9d0f5" font-size="12">¡Hola! Tengo estos</text>
+  <text x="120" y="208" fill="#c9d0f5" font-size="12">horarios disponibles:</text>
+  <g font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="106" y="234" width="96" height="30" rx="10" fill="none" stroke="#22e4ff"/><text x="154" y="253" fill="#22e4ff">Lun 10:00</text>
+    <rect x="212" y="234" width="96" height="30" rx="10" fill="url(#grad)"/><text x="260" y="253" fill="#07101e">Mar 15:30</text>
+    <rect x="318" y="234" width="96" height="30" rx="10" fill="none" stroke="#22e4ff"/><text x="366" y="253" fill="#22e4ff">Jue 09:00</text>
+  </g>
+  <rect x="300" y="280" width="114" height="34" rx="14" fill="#1e2a5a"/>
+  <text x="314" y="302" fill="#e8ecff" font-size="12">Mar 15:30 ✓</text>
+  <rect x="106" y="328" width="230" height="56" rx="14" fill="#141a3a" stroke="#2a3170"/>
+  <circle cx="124" cy="356" r="9" fill="#34d399"/><path d="M119 356 l4 4 l7-8" stroke="#062018" stroke-width="2.2" fill="none"/>
+  <text x="140" y="350" fill="#c9d0f5" font-size="12">Turno confirmado.</text>
+  <text x="140" y="368" fill="#6b74a8" font-size="11">Te aviso un día antes.</text>
+  <rect x="106" y="410" width="260" height="34" rx="17" fill="#141a3a" stroke="#2a3170"/>
+  <rect x="122" y="424" width="90" height="6" rx="3" fill="#4b5486"/>
+  <circle cx="398" cy="427" r="17" fill="url(#grad)"/>
+  <path d="M391 427 h12 m-5 -5 l5 5 l-5 5" stroke="#07101e" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+
+  <!-- calendario -->
+  <rect x="480" y="60" width="250" height="210" rx="16" fill="#0e1330" stroke="#2a3170"/>
+  <text x="500" y="90" fill="#e8ecff" font-size="13" font-weight="700">Agenda</text>
+  <g fill="#1a2150">
+    <rect x="500" y="106" width="26" height="26" rx="6"/><rect x="532" y="106" width="26" height="26" rx="6"/><rect x="564" y="106" width="26" height="26" rx="6"/><rect x="596" y="106" width="26" height="26" rx="6"/><rect x="628" y="106" width="26" height="26" rx="6"/><rect x="660" y="106" width="26" height="26" rx="6"/><rect x="692" y="106" width="26" height="26" rx="6"/>
+    <rect x="500" y="138" width="26" height="26" rx="6"/><rect x="532" y="138" width="26" height="26" rx="6"/><rect x="596" y="138" width="26" height="26" rx="6"/><rect x="628" y="138" width="26" height="26" rx="6"/><rect x="660" y="138" width="26" height="26" rx="6"/><rect x="692" y="138" width="26" height="26" rx="6"/>
+    <rect x="500" y="170" width="26" height="26" rx="6"/><rect x="532" y="170" width="26" height="26" rx="6"/><rect x="564" y="170" width="26" height="26" rx="6"/><rect x="596" y="170" width="26" height="26" rx="6"/><rect x="660" y="170" width="26" height="26" rx="6"/><rect x="692" y="170" width="26" height="26" rx="6"/>
+  </g>
+  <rect x="564" y="138" width="26" height="26" rx="6" fill="url(#grad)"/>
+  <rect x="628" y="170" width="26" height="26" rx="6" fill="#a855f7" fill-opacity=".5"/>
+  <rect x="500" y="214" width="210" height="38" rx="10" fill="#141a3a"/>
+  <rect x="500" y="214" width="4" height="38" rx="2" fill="#22e4ff"/>
+  <rect x="514" y="224" width="70" height="6" rx="3" fill="#e8ecff"/><rect x="514" y="237" width="110" height="5" rx="2.5" fill="#4b5486"/>
+
+  <!-- flujo de automatización -->
+  <g font-family="Consolas, monospace" font-size="11" text-anchor="middle">
+    <rect x="480" y="320" width="72" height="44" rx="10" fill="#0e1330" stroke="#22e4ff"/><text x="516" y="346" fill="#22e4ff">Telegram</text>
+    <rect x="569" y="320" width="72" height="44" rx="10" fill="#0e1330" stroke="#a855f7"/><text x="605" y="346" fill="#c9a6ff">IA</text>
+    <rect x="658" y="320" width="72" height="44" rx="10" fill="#0e1330" stroke="#ff4fd8"/><text x="694" y="346" fill="#ff9be9">Agenda</text>
+  </g>
+  <path d="M552 342 h17 M641 342 h17" stroke="#9aa3c7" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="605" y="400" fill="#6b74a8" font-size="11" font-family="Consolas, monospace" text-anchor="middle">flujo n8n</text>
+</svg>
